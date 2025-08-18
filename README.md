@@ -2,8 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Paper](https://img.shields.io/badge/Paper-ArXiv-orange.svg)](#)
 
 ## 📌 Overview
 
@@ -188,11 +186,6 @@ Precision per class:
 • DF (Dermatofibroma): 0.93
 ```
 
-### Computational Efficiency
-- **Parameters**: ~14M (vs 86M+ for Swin Transformer)
-- **Training Time**: ~4 hours on RTX 3080
-- **Inference Speed**: ~50ms per image
-- **Memory Usage**: ~6GB GPU memory
 
 ## 🚀 Quick Start
 
@@ -259,24 +252,6 @@ The `TransNet_Skin_Lesion_Classification.ipynb` contains:
 5. **📈 Training & Validation** - Complete training loops with monitoring
 6. **📊 Results & Evaluation** - Metrics calculation and visualization
 7. **🔍 Model Analysis** - Attention maps and feature visualization
-
-## 🔬 Ablation Studies
-
-### Architecture Components
-| Component | Test Accuracy | ΔAccuracy |
-|-----------|---------------|-----------|
-| **Full TransNet** | **97.32%** | - |
-| Without Transformer | 94.18% | -3.14% |
-| Without Attention | 95.67% | -1.65% |
-| ResNet-18 only | 91.45% | -5.87% |
-
-### Training Strategies
-| Strategy | Test Accuracy | Training Time |
-|----------|---------------|---------------|
-| **Balanced + Aug** | **97.32%** | 4h |
-| Imbalanced | 89.23% | 3.2h |
-| No Augmentation | 94.56% | 3.8h |
-| Different Weights | 95.78% | 4.1h |
 
 ## 🔮 Future Work
 
